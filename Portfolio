@@ -1,0 +1,25 @@
+Portfolio
+I have statrted to learn Arduino Programming .
+As first i learned how the arduino program works , how its syntax is , how it make a machine do its job .
+so firstly i learned how to turn on a led light as it was easy the code was-
+
+void setup(){
+pinMode(pin near led , OUTPUT);
+}
+void loop(){
+digitalWrite(13,HIGH);
+}
+
+And to make the led light blink the code is-
+
+void setup(){
+pinMode(pin near led , OUTPUT);
+}
+void loop(){
+digitalWrite(13,HIGH);
+delay(500);
+digitalWrite(13,LOW);
+delay(500);
+}
+
+So this delay in the program gives time to light to turn on and off in a given specific time we can change it according to our specifications.
